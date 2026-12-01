@@ -1,0 +1,112 @@
+<resources>
+    <string name="app_name">BacheCero</string>
+    <string name="lema">Reporta baches, mejora tu ciudad</string>
+    <string name="toca_para_omitir">Toca para continuar</string>
+
+    <!-- Navegación -->
+    <string name="nav_reportes">Reportes</string>
+    <string name="nav_mapa">Mapa</string>
+    <string name="nav_ajustes">Ajustes</string>
+    <string name="reportar_bache">Reportar bache</string>
+    <string name="sincronizar">Sincronizar</string>
+
+    <!-- Lista -->
+    <string name="filtro_todos">Todos</string>
+    <string name="filtro_mios">Mis reportes</string>
+    <string name="filtro_graves">Graves</string>
+    <string name="filtro_sin_reparar">Sin reparar</string>
+    <string name="lista_vacia">Aún no hay reportes.\nToca «Reportar bache» para crear el primero.</string>
+    <string name="resumen_lista">%1$d reportes · %2$d pendientes de subir</string>
+    <string name="sin_direccion">Ubicación sin dirección</string>
+    <string name="sync_pendiente">Pendiente de subir</string>
+    <string name="sync_ok">En la nube</string>
+    <string name="sync_error">Error al subir, se reintentará</string>
+
+    <!-- Reporte -->
+    <string name="titulo_nuevo_reporte">Nuevo reporte</string>
+    <string name="paso_foto">1. Foto del bache</string>
+    <string name="paso_ubicacion">2. Ubicación</string>
+    <string name="paso_detalles">3. Detalles</string>
+    <string name="tomar_foto">Tomar foto</string>
+    <string name="elegir_galeria">Galería</string>
+    <string name="usar_mi_ubicacion">Usar mi ubicación</string>
+    <string name="ayuda_mapa">Toca el mapa para ajustar el punto exacto del bache.</string>
+    <string name="buscando_ubicacion">Buscando ubicación…</string>
+    <string name="ubicacion_no_disponible">No se pudo obtener tu ubicación. Toca el mapa para marcarla.</string>
+    <string name="permiso_ubicacion_negado">Sin permiso de ubicación: marca el punto en el mapa.</string>
+    <string name="fuera_de_mexico">El punto parece estar fuera de México. Verifica la ubicación.</string>
+    <string name="precision_aprox">Precisión aprox. ±%1$d m</string>
+    <string name="severidad">Severidad</string>
+    <string name="descripcion">Descripción (ej. «bache profundo en carril derecho»)</string>
+    <string name="enviar_reporte">Guardar y enviar reporte</string>
+    <string name="falta_foto">Agrega una foto del bache.</string>
+    <string name="falta_ubicacion">Indica la ubicación del bache.</string>
+    <string name="falta_descripcion">Describe brevemente el bache.</string>
+    <string name="procesando_foto">Procesando foto…</string>
+    <string name="error_foto">No se pudo procesar la foto.</string>
+    <string name="reporte_guardado">Reporte guardado. Se enviará en cuanto haya conexión.</string>
+
+    <!-- Detalle -->
+    <string name="titulo_detalle">Detalle del reporte</string>
+    <string name="abrir_en_mapas">Abrir en mapas</string>
+    <string name="compartir">Compartir</string>
+    <string name="eliminar">Eliminar</string>
+    <string name="confirmar_eliminar">¿Eliminar este reporte? También se borrará de la nube y dejará de verse para todos.</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="reportado_por">Reportado por %1$s</string>
+    <string name="anonimo">un ciudadano anónimo</string>
+    <string name="compartir_texto">🚧 Bache %1$s reportado en %2$s\n%3$s\nhttps://www.openstreetmap.org/?mlat=%4$s&amp;mlon=%5$s#map=19/%4$s/%5$s\n#BacheCero</string>
+
+    <!-- Historial de atención -->
+    <string name="historial_titulo">Historial de atención</string>
+    <string name="historial_reportado">Reportado por %1$s</string>
+    <string name="historial_sin_eventos">Aún no hay acciones de la autoridad sobre este reporte.</string>
+    <string name="evento_meta">%1$s · %2$s</string>
+
+    <!-- Autoridad: atender reporte -->
+    <string name="atender_reporte">Actualizar estatus</string>
+    <string name="atender_titulo">Actualizar estatus del reporte</string>
+    <string name="atender_nota">Nota pública (opcional)</string>
+    <string name="atender_nota_ayuda">Se muestra a la ciudadanía en el historial. Ej. «Cuadrilla asignada para el lunes».</string>
+    <string name="atender_aplicar">Aplicar</string>
+    <string name="atender_ok">Estatus actualizado</string>
+    <string name="atender_requiere_nube">El reporte aún no se ha subido a la nube.</string>
+    <string name="enviando">Enviando…</string>
+
+    <!-- Autoridad: sesión -->
+    <string name="ajustes_autoridad">Acceso para autoridades</string>
+    <string name="autoridad_explicacion">Funcionarios registrados pueden actualizar el estatus de los reportes.</string>
+    <string name="autoridad_iniciar">Iniciar sesión como autoridad</string>
+    <string name="autoridad_cerrar">Cerrar sesión</string>
+    <string name="autoridad_sesion">Sesión iniciada: %1$s</string>
+    <string name="correo">Correo</string>
+    <string name="contrasena">Contraseña</string>
+    <string name="iniciar_sesion">Entrar</string>
+    <string name="faltan_credenciales">Escribe tu correo y contraseña.</string>
+    <string name="sesion_iniciada">Sesión iniciada: %1$s</string>
+    <string name="sesion_cerrada">Sesión cerrada</string>
+
+    <!-- Errores de autoridad -->
+    <string name="error_credenciales">Correo o contraseña incorrectos.</string>
+    <string name="error_no_autoridad">Esta cuenta no está registrada como autoridad activa.</string>
+    <string name="error_sin_cambios">Elige otro estatus o escribe una nota.</string>
+    <string name="error_sesion_expirada">Tu sesión expiró. Vuelve a iniciar sesión en Ajustes.</string>
+    <string name="error_no_encontrado">El reporte ya no existe en la nube.</string>
+    <string name="error_sin_conexion">Sin conexión. Esta acción requiere internet.</string>
+    <string name="error_servidor">El servidor rechazó la operación. Intenta de nuevo.</string>
+
+    <!-- Ajustes -->
+    <string name="ajustes_perfil">Perfil</string>
+    <string name="alias_hint">Alias público (opcional)</string>
+    <string name="guardar">Guardar</string>
+    <string name="alias_guardado">Alias guardado</string>
+    <string name="ajustes_sync">Sincronización</string>
+    <string name="solo_wifi">Subir y descargar solo con Wi-Fi</string>
+    <string name="backend_ok">Nube conectada (Supabase: SQL + JSONB + Storage)</string>
+    <string name="backend_no">Modo solo local: configura supabase.url y supabase.anonKey en local.properties para activar la nube.</string>
+    <string name="ultima_sync">Última sincronización: %1$s</string>
+    <string name="nunca">nunca</string>
+    <string name="sincronizando">Sincronizando…</string>
+    <string name="ajustes_info">¿Sabías que…?</string>
+    <string name="info_072">En la Ciudad de México también puedes reportar baches al 072 (Línea de Servicios Urbanos). En otros municipios consulta la línea de atención ciudadana de tu ayuntamiento.</string>
+</resources>

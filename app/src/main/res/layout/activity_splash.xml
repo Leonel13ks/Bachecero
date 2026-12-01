@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/raiz"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/azul_splash"
+    android:clipChildren="false">
+
+    <LinearLayout
+        android:id="@+id/contenido"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:clipChildren="false"
+        android:gravity="center_horizontal"
+        android:orientation="vertical">
+
+        <FrameLayout
+            android:layout_width="200dp"
+            android:layout_height="200dp"
+            android:clipChildren="false">
+
+            <!-- Ícono recortado: fondo + carretera con el bache + sombra del pin -->
+            <FrameLayout
+                android:id="@+id/icono"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@drawable/splash_marco_icono"
+                android:clipToOutline="true"
+                android:elevation="8dp">
+
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:importantForAccessibility="no"
+                    android:scaleType="fitXY"
+                    android:src="@drawable/ic_launcher_background" />
+
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/splash_carretera" />
+
+                <ImageView
+                    android:id="@+id/sombra"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/splash_sombra" />
+            </FrameLayout>
+
+            <!-- El pin va fuera del recorte para poder "caer" desde arriba -->
+            <ImageView
+                android:id="@+id/pin"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:elevation="9dp"
+                android:importantForAccessibility="no"
+                android:src="@drawable/splash_pin" />
+        </FrameLayout>
+
+        <TextView
+            android:id="@+id/titulo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:text="@string/app_name"
+            android:textColor="@color/white"
+            android:textSize="38sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/lema"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="@string/lema"
+            android:textColor="@color/naranja_claro"
+            android:textSize="16sp" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/omitir"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_marginBottom="48dp"
+        android:alpha="0.6"
+        android:text="@string/toca_para_omitir"
+        android:textColor="@color/asfalto_claro"
+        android:textSize="13sp"
+        tools:ignore="TextContrastCheck" />
+</FrameLayout>

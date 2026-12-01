@@ -1,0 +1,25 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.BacheCero" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/naranja_vial</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/naranja_contenedor</item>
+        <item name="colorOnPrimaryContainer">@color/naranja_contenedor_oscuro</item>
+        <item name="colorSecondary">@color/asfalto</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorTertiary">@color/verde_mx</item>
+    </style>
+
+    <style name="Theme.BacheCero" parent="Base.Theme.BacheCero" />
+
+    <!-- Pantalla de inicio animada: el splash del sistema solo muestra el fondo,
+         sin ícono, para que la animación de SplashActivity arranque sin "saltos". -->
+    <style name="Theme.BacheCero.Splash">
+        <item name="android:windowBackground">@color/azul_splash</item>
+        <item name="android:windowSplashScreenBackground">@color/azul_splash</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@android:color/transparent</item>
+        <item name="android:windowSplashScreenAnimationDuration">0</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+</resources>

@@ -1,0 +1,12 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.BacheCero" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/naranja_claro</item>
+        <item name="colorOnPrimary">@color/naranja_contenedor_oscuro</item>
+        <item name="colorPrimaryContainer">@color/naranja_contenedor_oscuro</item>
+        <item name="colorOnPrimaryContainer">@color/naranja_contenedor</item>
+        <item name="colorSecondary">@color/asfalto_claro</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <item name="colorTertiary">#FF7AD9AE</item>
+    </style>
+</resources>

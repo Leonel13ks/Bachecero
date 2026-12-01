@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Marca: naranja de señalamiento vial + gris asfalto -->
+    <color name="naranja_vial">#FFE65100</color>
+    <color name="naranja_claro">#FFFFB68F</color>
+    <color name="naranja_contenedor">#FFFFDBCB</color>
+    <color name="naranja_contenedor_oscuro">#FF7A2E00</color>
+    <color name="asfalto">#FF37474F</color>
+    <color name="asfalto_claro">#FFB0BEC5</color>
+    <!-- Fondo de la pantalla de inicio: azul noche (contrasta con el ícono naranja) -->
+    <color name="azul_splash">#FF0A1F3D</color>
+    <color name="verde_mx">#FF006847</color>
+
+    <!-- Severidad -->
+    <color name="severidad_leve">#FFF9A825</color>
+    <color name="severidad_moderado">#FFEF6C00</color>
+    <color name="severidad_grave">#FFC62828</color>
+
+    <!-- Estatus -->
+    <color name="estatus_reportado">#FF546E7A</color>
+    <color name="estatus_revision">#FF1565C0</color>
+    <color name="estatus_reparacion">#FF6A1B9A</color>
+    <color name="estatus_reparado">#FF2E7D32</color>
+</resources>

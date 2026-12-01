@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Bache -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M38,70.5a16,7.5 0,1 0,32 0a16,7.5 0,1 0,-32 0z" />
+    <!-- Grietas -->
+    <path
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="1.6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M38.5,72L33,74.5L29,73.5M69.5,71L75,69L79,71" />
+    <!-- Pin con signo de advertencia recortado -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M54,64.5C54,64.5 42,50.5 42,38A12,12 0,1 1,66 38C66,50.5 54,64.5 54,64.5ZM52.4,30.5h3.2l-0.6,10h-2zM52.2,44a1.8,1.8 0,1 0,3.6 0a1.8,1.8 0,1 0,-3.6 0z" />
+</vector>

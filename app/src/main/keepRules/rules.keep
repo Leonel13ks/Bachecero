@@ -1,0 +1,18 @@
+# Reglas R8 del proyecto BacheCero (AGP combina todos los archivos de src/main/keepRules).
+# Ver https://d.android.com/r/tools/r8/keep-rules
+
+# --- Stack traces legibles en Play Console (se desofuscan con mapping.txt) ---
+-keepattributes SourceFile,LineNumberTable
+-renamesourcefileattribute SourceFile
+
+# --- Modelos de datos (equivalente a proteger los DTOs de Retrofit/Gson) ---
+# BacheCero no usa Gson: el JSON de Supabase se arma/lee a mano con org.json usando
+# claves literales ("foto_url", "detalles", ...), por lo que la ofuscación no rompe el mapeo.
+# Aun así se conservan los modelos y sus enums: Room los persiste por nombre (Severidad.GRAVE ->
+# "GRAVE") y el backend envía esos mismos nombres; conservarlos evita fallos en producción si en
+# el futuro se agrega serialización por reflexión.
+-keep class com.example.bachecero.data.local.BacheEntity { *; }
+-keep class com.example.bachecero.data.local.BacheEventoEntity { *; }
+-keep enum com.example.bachecero.data.local.** { *; }
+
+# Room, WorkManager, OkHttp, Coil y osmdroid traen sus propias consumer rules en sus AAR.
